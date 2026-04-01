@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "name": "Resume Builder Pro",
+    "description": "Create professional resumes easily",
+    "price": 10,
+    "period": "monthly",
+    "tag": "popular",
+    "tagType": "Popular",
+    "features": ["100+ templates", "ATS optimized", "PDF export"],
+    "icon": "📄"
+  },
+  {
+    "id": 2,
+    "name": "Portfolio Maker",
+    "description": "Build your portfolio website easily",
+    "price": 15,
+    "period": "monthly",
+    "tag": "new",
+    "tagType": "New",
+    "features": ["Custom domain", "SEO ready", "Fast hosting"],
+    "icon": "🌐"
+  }
+]
